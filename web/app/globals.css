@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply bg-background text-on-surface antialiased; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-primary-container; }
+}
+@layer components {
+  .card { @apply rounded-xl border border-sand/60 bg-surface-container-lowest p-6 shadow-card; }
+  .chip { @apply inline-flex items-center rounded-full bg-surface-container px-3 py-1 text-sm font-medium text-on-surface-variant; }
+}
